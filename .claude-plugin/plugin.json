@@ -1,0 +1,8 @@
+{
+  "name": "zero-to-play",
+  "version": "1.0.0",
+  "description": "Dall'idea di un'app all'app Android pubblicata su Google Play, per chi non ha mai programmato. Cinque fasi, ognuna con il suo controllo.",
+  "author": { "name": "Ingrossidea" },
+  "license": "MIT",
+  "keywords": ["android", "google-play", "principianti", "italiano"]
+}

@@ -1,0 +1,30 @@
+# Chiavi e segreti: non devono mai entrare nello storico
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+keystore.properties
+local.properties
+*service-account*.json
+*chiave*.json
+.env
+.env.*
+
+# File prodotti dalla costruzione dell'app
+build/
+.gradle/
+*.apk
+*.aab
+captures/
+.cxx/
+
+# File del programma di sviluppo e del sistema
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Impostazioni personali di Claude Code
+.claude/settings.local.json
+CLAUDE.local.md

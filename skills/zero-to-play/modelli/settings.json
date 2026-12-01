@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/.segreti-app/**)",
+      "Edit(~/.segreti-app/**)"
+    ]
+  }
+}

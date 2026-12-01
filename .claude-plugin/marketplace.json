@@ -1,0 +1,11 @@
+{
+  "name": "zero-to-play",
+  "owner": { "name": "Ingrossidea" },
+  "plugins": [
+    {
+      "name": "zero-to-play",
+      "source": "./",
+      "description": "Dall'idea di un'app all'app Android pubblicata su Google Play, per chi non ha mai programmato."
+    }
+  ]
+}
